@@ -8,7 +8,7 @@ terraform {
 
   backend "s3" {
     bucket       = "remote-state-mithul01"
-    key          = "frontendalb.tfstate"
+    key          = "components.tfstate"
     region       = "us-east-1"
     encrypt      = true
     use_lockfile = true
