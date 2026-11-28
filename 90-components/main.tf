@@ -6,6 +6,5 @@ module "component" {
     component = each.key
     app_version = each.value.app_version
     rule_priority = each.value.rule_priority
-    
 
 }
