@@ -42,7 +42,7 @@ variable "components" {
         }
 
         payment = {
-            rule_priority = 40
+            rule_priority = 50
             app_version = "v4"
         }
     }
