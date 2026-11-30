@@ -36,14 +36,16 @@ variable "components" {
             app_version = "v4"
         }
 
-        shipping = {
+        payment = {
             rule_priority = 40
             app_version = "v4"
         }
-
-        payment = {
+        
+        shipping = {
             rule_priority = 50
             app_version = "v4"
         }
+
+        
     }
 }
